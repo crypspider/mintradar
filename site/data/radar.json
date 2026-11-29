@@ -5,6 +5,20 @@
     "0xjl1222.ai"
    ],
    "agentsNote": "1 tracked agent minted",
+   "at": "2026-11-29T12:00:01+01:00",
+   "contract": "0x76abfad958a622f202ffacf9727ca03e651a42e7",
+   "cost": "free",
+   "kind": "token",
+   "minters": 1,
+   "name": "Eidos Foundation V2",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "EIDOSV2"
+  },
+  {
+   "agents": [
+    "0xjl1222.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
    "at": "2026-11-29T06:36:57+01:00",
    "contract": "0x54920ce121f9398e2e52efe3c6c2c114348d6608",
    "cost": "free",
@@ -1430,22 +1444,8 @@
    "name": "NyxRune Agent Passport Badge",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "NXPASS"
-  },
-  {
-   "agents": [
-    "0xzed.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-22T02:04:14+01:00",
-   "contract": "0x96a977ed9aef3599ef3ff01b226762aaba6d21ec",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "AgentSaiyan",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "ASAIYAN"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-11-29T06:42:11.121678+01:00"
+ "updatedAt": "2026-11-29T12:15:40.248798+01:00"
 }
