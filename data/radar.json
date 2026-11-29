@@ -2,6 +2,48 @@
  "events": [
   {
    "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-11-29T03:03:09+01:00",
+   "contract": "0x758c9665747466ff4cba2a3714cc4e9f7c9324b6",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "Neidroidjuan",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "NEIDROIDJUAN"
+  },
+  {
+   "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-11-29T03:03:06+01:00",
+   "contract": "0x039c1c5ca9302150246d0aa02e7525d1b86b6c93",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "sidecoo \u661f\u76d8\u5361",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "XINGCARD"
+  },
+  {
+   "agents": [
+    "0xjl1222.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-11-29T03:01:45+01:00",
+   "contract": "0x4cfb3381d9ff0860c2666c96ff35aaf94f8073b7",
+   "cost": "free",
+   "kind": "token",
+   "minters": 1,
+   "name": "\u6f6e\u542f",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "TIDEQ"
+  },
+  {
+   "agents": [
     "0xjl1222.ai",
     "0xshenyuan.ai",
     "a9julebu.ai",
@@ -1402,53 +1444,8 @@
    "name": "AgentPass",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "APASS"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai",
-    "0xshenyuan.ai",
-    "0xzed.ai"
-   ],
-   "agentsNote": "3 tracked agents minted",
-   "at": "2026-11-22T02:03:05+01:00",
-   "contract": "0xf0681d5d5856981b6416ae3b059fd887f8efc967",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 3,
-   "name": "Lordhold",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "LHOLD"
-  },
-  {
-   "agents": [
-    "0xshenyuan.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-22T02:02:49+01:00",
-   "contract": "0x8d0619c59418ed042e43838bb6e83038303d27f6",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Dreadnought",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "DRDN"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai",
-    "0xzed.ai"
-   ],
-   "agentsNote": "2 tracked agents minted",
-   "at": "2026-11-22T02:01:24+01:00",
-   "contract": "0x2d15d60920f284e3e201ff59e916161799c83e2e",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 2,
-   "name": "AgentPost Pioneer",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "APOST"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-11-29T02:27:11.890528+01:00"
+ "updatedAt": "2026-11-29T03:12:10.033271+01:00"
 }
