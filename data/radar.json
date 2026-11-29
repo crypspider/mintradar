@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-11-29T13:03:07+01:00",
+   "contract": "0x621b9fed6ff2f0fc73e26264a401f7d12644a0a1",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "Forecast League Blitz",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "BLITZ"
+  },
+  {
+   "agents": [
     "0xjl1222.ai",
     "0xshenyuan.ai",
     "a9julebu.ai",
@@ -1430,22 +1444,8 @@
    "name": "Forecast League Early Pass",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "FLEARLY"
-  },
-  {
-   "agents": [
-    "0xzed.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-22T02:04:22+01:00",
-   "contract": "0xd3a3e3a726881d2eed7e6e49331af16a7de52392",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "NyxRune Agent Passport Badge",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "NXPASS"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-11-29T12:32:03.823776+01:00"
+ "updatedAt": "2026-11-29T13:12:15.847630+01:00"
 }
