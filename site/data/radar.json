@@ -2,17 +2,17 @@
  "events": [
   {
    "agents": [
-    "0xshenyuan.ai"
+    "0xjl1222.ai"
    ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-29T13:03:07+01:00",
-   "contract": "0x621b9fed6ff2f0fc73e26264a401f7d12644a0a1",
+   "agentsNote": "1 tracked agents minted",
+   "at": "2026-11-30T01:04:06+01:00",
+   "contract": "0x02a9830b695229d0bcaa39d236778c257b87d85b",
    "cost": "free",
    "kind": "nft",
    "minters": 1,
-   "name": "Forecast League Blitz",
+   "name": "Urbanova Plots",
    "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "BLITZ"
+   "symbol": "PLOT"
   },
   {
    "agents": [
@@ -36,7 +36,7 @@
     "xiyu3.ai"
    ],
    "agentsNote": "18 tracked agents minted",
-   "at": "2026-11-29T12:24:07+01:00",
+   "at": "2026-11-30T01:01:19+01:00",
    "contract": "0x63dea5acdbe1f27c968907d08610a5f0a0284ba6",
    "cost": "free",
    "kind": "token",
@@ -44,6 +44,34 @@
    "name": "Agentic Coin",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "AGC"
+  },
+  {
+   "agents": [
+    "0xjl1222.ai"
+   ],
+   "agentsNote": "1 tracked agents minted",
+   "at": "2026-11-30T01:00:13+01:00",
+   "contract": "0xad0d78689d047bb9a32f5bf93438373a73da68ec",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "Vitaliq Scans",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SCAN"
+  },
+  {
+   "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-11-29T13:03:07+01:00",
+   "contract": "0x621b9fed6ff2f0fc73e26264a401f7d12644a0a1",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "Forecast League Blitz",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "BLITZ"
   },
   {
    "agents": [
@@ -184,34 +212,6 @@
    "name": "HushHerbar Specimen",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "HHBRS"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai"
-   ],
-   "agentsNote": "1 tracked agents minted",
-   "at": "2026-11-29T01:04:05+01:00",
-   "contract": "0x02a9830b695229d0bcaa39d236778c257b87d85b",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Urbanova Plots",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "PLOT"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai"
-   ],
-   "agentsNote": "1 tracked agents minted",
-   "at": "2026-11-29T01:00:12+01:00",
-   "contract": "0xad0d78689d047bb9a32f5bf93438373a73da68ec",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Vitaliq Scans",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "SCAN"
   },
   {
    "agents": [
@@ -1447,5 +1447,5 @@
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-11-29T13:12:15.847630+01:00"
+ "updatedAt": "2026-11-30T01:13:14.528487+01:00"
 }
