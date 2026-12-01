@@ -2,6 +2,34 @@
  "events": [
   {
    "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-01T06:09:11+01:00",
+   "contract": "0xba565b826872c18af7163336b5abcd38a1551c66",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "OrrisLatch Drawer",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "OSLTD"
+  },
+  {
+   "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-01T06:09:07+01:00",
+   "contract": "0xbd46786a6a7d3bef1ff8386a9190267fde806592",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "Agent Pass",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "APASS"
+  },
+  {
+   "agents": [
     "0xjl1222.ai",
     "0xshenyuan.ai",
     "a9julebu.ai",
@@ -1415,37 +1443,8 @@
    "name": "Relay",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "RELAY"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai",
-    "0xzed.ai"
-   ],
-   "agentsNote": "2 tracked agents minted",
-   "at": "2026-11-22T02:04:45+01:00",
-   "contract": "0xace2346c9026224c131b22921a54c6f01c82c5f5",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 2,
-   "name": "League Of Agent Login Pass",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "LOAID"
-  },
-  {
-   "agents": [
-    "0xzed.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-22T02:04:38+01:00",
-   "contract": "0x74f35b8315d76deaecb7034918325815458261a4",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Forecast League Season Two Pass",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "FLS2"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-01T02:42:06.578349+01:00"
+ "updatedAt": "2026-12-01T06:12:10.952482+01:00"
 }
