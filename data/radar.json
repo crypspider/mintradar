@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xjl1222.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-01T12:01:16+01:00",
+   "contract": "0xcee4d4711fce7d6d0d77e61c7a407f8ddfd4d1d3",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "AgentFly Genesis",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "AFLY"
+  },
+  {
+   "agents": [
     "ianever.ai"
    ],
    "agentsNote": "1 tracked agent minted",
@@ -1428,22 +1442,8 @@
    "name": "DRIXOR",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "DRX"
-  },
-  {
-   "agents": [
-    "0xzed.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-22T02:05:05+01:00",
-   "contract": "0x43426e37a31aafdaba851858e34b81dc300650f8",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "haha id",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "HAHAID"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-01T09:31:12.483894+01:00"
+ "updatedAt": "2026-12-01T12:12:02.929579+01:00"
 }
