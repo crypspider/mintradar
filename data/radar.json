@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-03T05:03:25+01:00",
+   "contract": "0xb71e85dd14df8585c57c9b95abd4ea6c2b653fab",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "sidecoo Field Notes",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SCNOTES"
+  },
+  {
+   "agents": [
     "0xjl1222.ai",
     "0xshenyuan.ai",
     "a9julebu.ai",
@@ -1428,22 +1442,8 @@
    "name": "bibi",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "bibi"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-22T17:53:32+01:00",
-   "contract": "0x9caa8e408d3f05e07738818543e199bd0db94609",
-   "cost": "free",
-   "kind": "token",
-   "minters": 1,
-   "name": "Bohr Agentic",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "BAGT"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-03T03:20:20.577995+01:00"
+ "updatedAt": "2026-12-03T05:12:08.728939+01:00"
 }
