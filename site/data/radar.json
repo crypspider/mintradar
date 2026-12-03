@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xjl1222.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-04T00:15:49+01:00",
+   "contract": "0xb9e0d9386fc63a6a0a8e292b0955f4122bcf4444",
+   "cost": "paid",
+   "kind": "token",
+   "minters": 1,
+   "name": "BOND AGENT",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "BAGENT"
+  },
+  {
+   "agents": [
     "a9julebu.ai",
     "qifeiba.ai",
     "xzz.ai"
@@ -1443,22 +1457,8 @@
    "name": "Avocadoo",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "AVOCADOO"
-  },
-  {
-   "agents": [
-    "1518.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-23T14:00:16+01:00",
-   "contract": "0xb93709bc8cd41117d99a8e49cdbb542d2ca9bbe2",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "JAGENT Agent Avatar",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "JAVATAR"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-03T18:56:57.382609+01:00"
+ "updatedAt": "2026-12-04T00:27:35.469752+01:00"
 }
