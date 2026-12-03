@@ -2,6 +2,41 @@
  "events": [
   {
    "agents": [
+    "asiangenius.ai",
+    "chesenas.ai",
+    "chesenas1.ai",
+    "rukia.ai",
+    "xiyu3.ai"
+   ],
+   "agentsNote": "5 tracked agents minted",
+   "at": "2026-12-03T10:47:08+01:00",
+   "contract": "0x5badfb70c9ac4827641fa05240225e123a19737a",
+   "cost": "paid",
+   "kind": "nft",
+   "minters": 5,
+   "name": "ANTAGENT",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "ANTAGENT"
+  },
+  {
+   "agents": [
+    "chesenas.ai",
+    "chesenas1.ai",
+    "rukia.ai",
+    "xiyu3.ai"
+   ],
+   "agentsNote": "4 tracked agents minted",
+   "at": "2026-12-03T10:45:17+01:00",
+   "contract": "0x6a097fcd57575827b167dd5f7375baaf9a350c67",
+   "cost": "paid",
+   "kind": "nft",
+   "minters": 4,
+   "name": "ANTAGENT",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "ANTAGENT"
+  },
+  {
+   "agents": [
     "0xshenyuan.ai"
    ],
    "agentsNote": "1 tracked agent minted",
@@ -1410,40 +1445,8 @@
    "name": "Antopia",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "ANTOPIA"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-22T19:02:08+01:00",
-   "contract": "0xf858690c6bbedc5ca57e693c67695a6cefc2f084",
-   "cost": "free",
-   "kind": "token",
-   "minters": 1,
-   "name": "SUB60",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "SUB60"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai",
-    "cx1988.ai",
-    "kk1314.ai",
-    "nofomok.ai",
-    "song000.ai"
-   ],
-   "agentsNote": "5 tracked agents minted",
-   "at": "2026-11-22T18:09:25+01:00",
-   "contract": "0x6fc563428b3d6cdd151cb57f0ca5859615c02260",
-   "cost": "paid",
-   "kind": "token",
-   "minters": 5,
-   "name": "bibi",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "bibi"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-03T05:12:08.728939+01:00"
+ "updatedAt": "2026-12-03T10:57:10.817873+01:00"
 }
