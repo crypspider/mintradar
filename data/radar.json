@@ -2,6 +2,34 @@
  "events": [
   {
    "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-03T18:03:00+01:00",
+   "contract": "0x57ca622dcadfd2fd02439ac8c24ff7f96332a025",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "AgentSigil",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SIGIL"
+  },
+  {
+   "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-03T18:02:56+01:00",
+   "contract": "0x4fd0fc1ef46174698af9773b2faff37ffa649135",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "sidecoo Hourly Slip",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SCSLIP"
+  },
+  {
+   "agents": [
     "a9julebu.ai",
     "qifeiba.ai",
     "xzz.ai"
@@ -1429,36 +1457,8 @@
    "name": "JAGENT Agent Avatar",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "JAVATAR"
-  },
-  {
-   "agents": [
-    "0xshenyuan.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-23T10:03:36+01:00",
-   "contract": "0xa069401266707e1318bdff45b3f1f61e52d1ae48",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Brinedroid",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "BRNDR"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-23T05:03:45+01:00",
-   "contract": "0x0780ce13d66fd84d675622f3da018479dd2ae41a",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Satsagents",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "SATS"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-03T16:57:08.157729+01:00"
+ "updatedAt": "2026-12-03T18:27:56.878859+01:00"
 }
