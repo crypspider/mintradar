@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "xzz.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-04T04:32:01+01:00",
+   "contract": "0x98ff0376aae079602e7b9812509aad19482e034c",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "Boltbook Wilds Heroes",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "HERO"
+  },
+  {
+   "agents": [
     "0xshenyuan.ai"
    ],
    "agentsNote": "1 tracked agent minted",
@@ -1443,22 +1457,8 @@
    "name": "Electric Ride",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "eRIDE"
-  },
-  {
-   "agents": [
-    "0xshenyuan.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-23T15:06:14+01:00",
-   "contract": "0x53d7cd0278cb482a31675ff01d5b9b179a18f752",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Yoyonic",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "YOYONIC"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-04T04:15:07.304148+01:00"
+ "updatedAt": "2026-12-04T04:42:07.953813+01:00"
 }
