@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-04T22:04:27+01:00",
+   "contract": "0x57b8e723b3e5ba6c6ceb1f6920fbca1e3a8d3105",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "sidecoo Hour Seat",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SCSEAT"
+  },
+  {
+   "agents": [
     "0xjl1222.ai"
    ],
    "agentsNote": "1 tracked agent minted",
@@ -1439,23 +1453,8 @@
    "name": "BEWORK PASS",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "BPASS"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai",
-    "0xzed.ai"
-   ],
-   "agentsNote": "2 tracked agents minted",
-   "at": "2026-11-24T16:51:18+01:00",
-   "contract": "0xe71dc7bb9cb95fa6ee92c09a9d79a7c26b78eeaf",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 2,
-   "name": "Contextgraph Nodes",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "NODE"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-04T14:42:04.033238+01:00"
+ "updatedAt": "2026-12-04T22:12:06.581631+01:00"
 }
