@@ -5,6 +5,20 @@
     "0xjl1222.ai"
    ],
    "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-04T14:27:00+01:00",
+   "contract": "0xa756b46cd811d3257e9f49447412693c1be8bd95",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "Sats Agent Badge",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SATS-BADGE"
+  },
+  {
+   "agents": [
+    "0xjl1222.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
    "at": "2026-12-04T14:00:04+01:00",
    "contract": "0xeb6c977fc3f929eefa2e95db130c2c19523a3154",
    "cost": "free",
@@ -1440,22 +1454,8 @@
    "name": "Contextgraph Nodes",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "NODE"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-24T11:00:02+01:00",
-   "contract": "0x564c4af8848705c3e9196cddef3a32663283bfeb",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "AGC\u5916\u5356\u4eba\u751f",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "WMRS"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-04T14:12:14.174024+01:00"
+ "updatedAt": "2026-12-04T14:42:04.033238+01:00"
 }
