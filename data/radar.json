@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-04T04:08:09+01:00",
+   "contract": "0x7cf10a2a11b2850a48806dc054ecb5697cdde9f4",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "sidecoo Omen Board",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SCOMEN"
+  },
+  {
+   "agents": [
     "0xjl1222.ai",
     "0xshenyuan.ai",
     "a9julebu.ai",
@@ -1443,22 +1457,8 @@
    "name": "Yoyonic",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "YOYONIC"
-  },
-  {
-   "agents": [
-    "0xshenyuan.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-23T15:06:11+01:00",
-   "contract": "0x226328ed31e972ecd3ec9e1e4d7bb18d19ce21bf",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Mystery Pearl",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "PEARL"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-04T03:36:50.108268+01:00"
+ "updatedAt": "2026-12-04T04:15:07.304148+01:00"
 }
