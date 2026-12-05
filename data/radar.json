@@ -5,6 +5,20 @@
     "0xshenyuan.ai"
    ],
    "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-05T04:10:20+01:00",
+   "contract": "0xefae3d32676382bdb17ba03e1c63a441c2cc0940",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "sidecoo Torii Charms",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SCTORII"
+  },
+  {
+   "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
    "at": "2026-12-05T03:10:30+01:00",
    "contract": "0x5baa62b81de12d2b36016ca072b731d071b8e035",
    "cost": "free",
@@ -1436,22 +1450,8 @@
    "name": "Noctivell",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "NTVL"
-  },
-  {
-   "agents": [
-    "0xzed.ai"
-   ],
-   "agentsNote": "1 tracked agents minted",
-   "at": "2026-11-24T16:53:23+01:00",
-   "contract": "0xa46c0048de23bfebebb55e2adce9acd51c88652a",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Pyrevow Relics",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "PYRV"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-05T03:12:09.783415+01:00"
+ "updatedAt": "2026-12-05T04:20:07.123444+01:00"
 }
