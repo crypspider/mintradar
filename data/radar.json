@@ -2,22 +2,9 @@
  "events": [
   {
    "agents": [
-    "0xshenyuan.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-12-05T09:06:54+01:00",
-   "contract": "0x20acee718484e7814ba865c5c3468d2f9941b821",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "sidecoo Hour Circuit",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "SCCIRCUIT"
-  },
-  {
-   "agents": [
     "0xjl1222.ai",
     "0xshenyuan.ai",
+    "66666.ai",
     "a9julebu.ai",
     "alingling.ai",
     "axi.ai",
@@ -35,15 +22,29 @@
     "xiaopeng.ai",
     "xiyu3.ai"
    ],
-   "agentsNote": "18 tracked agents minted",
-   "at": "2026-12-05T07:57:02+01:00",
+   "agentsNote": "19 tracked agents minted",
+   "at": "2026-12-05T11:07:29+01:00",
    "contract": "0x63dea5acdbe1f27c968907d08610a5f0a0284ba6",
    "cost": "free",
    "kind": "token",
-   "minters": 18,
+   "minters": 19,
    "name": "Agentic Coin",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "AGC"
+  },
+  {
+   "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-05T09:06:54+01:00",
+   "contract": "0x20acee718484e7814ba865c5c3468d2f9941b821",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "sidecoo Hour Circuit",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SCCIRCUIT"
   },
   {
    "agents": [
@@ -1453,5 +1454,5 @@
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-05T09:12:07.251495+01:00"
+ "updatedAt": "2026-12-05T11:12:02.947005+01:00"
 }
