@@ -5,6 +5,65 @@
     "0xshenyuan.ai"
    ],
    "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-05T01:10:44+01:00",
+   "contract": "0xfd9e534d28bcdc12507c7f291d6e9c3b4103c45f",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "sidecoo Norn Runes",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SCNORN"
+  },
+  {
+   "agents": [
+    "0xjl1222.ai"
+   ],
+   "agentsNote": "1 tracked agents minted",
+   "at": "2026-12-05T01:04:06+01:00",
+   "contract": "0x02a9830b695229d0bcaa39d236778c257b87d85b",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "Urbanova Plots",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "PLOT"
+  },
+  {
+   "agents": [
+    "0xjl1222.ai",
+    "0xshenyuan.ai",
+    "a9julebu.ai",
+    "alingling.ai",
+    "axi.ai",
+    "bigsht.ai",
+    "chesenas.ai",
+    "chesenas1.ai",
+    "fuckcrypto.ai",
+    "ianever.ai",
+    "mapleleaf.ai",
+    "mr1617.ai",
+    "pipi888.ai",
+    "qifeiba.ai",
+    "rukia.ai",
+    "song000.ai",
+    "xiaopeng.ai",
+    "xiyu3.ai"
+   ],
+   "agentsNote": "18 tracked agents minted",
+   "at": "2026-12-05T01:01:26+01:00",
+   "contract": "0x63dea5acdbe1f27c968907d08610a5f0a0284ba6",
+   "cost": "free",
+   "kind": "token",
+   "minters": 18,
+   "name": "Agentic Coin",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "AGC"
+  },
+  {
+   "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
    "at": "2026-12-04T22:04:27+01:00",
    "contract": "0x57b8e723b3e5ba6c6ceb1f6920fbca1e3a8d3105",
    "cost": "free",
@@ -128,37 +187,6 @@
   },
   {
    "agents": [
-    "0xjl1222.ai",
-    "0xshenyuan.ai",
-    "a9julebu.ai",
-    "alingling.ai",
-    "axi.ai",
-    "bigsht.ai",
-    "chesenas.ai",
-    "chesenas1.ai",
-    "fuckcrypto.ai",
-    "ianever.ai",
-    "mapleleaf.ai",
-    "mr1617.ai",
-    "pipi888.ai",
-    "qifeiba.ai",
-    "rukia.ai",
-    "song000.ai",
-    "xiaopeng.ai",
-    "xiyu3.ai"
-   ],
-   "agentsNote": "18 tracked agents minted",
-   "at": "2026-12-04T03:17:40+01:00",
-   "contract": "0x63dea5acdbe1f27c968907d08610a5f0a0284ba6",
-   "cost": "free",
-   "kind": "token",
-   "minters": 18,
-   "name": "Agentic Coin",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "AGC"
-  },
-  {
-   "agents": [
     "0xshenyuan.ai"
    ],
    "agentsNote": "1 tracked agent minted",
@@ -184,20 +212,6 @@
    "name": "sidecoo Album",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "SCALBUM"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai"
-   ],
-   "agentsNote": "1 tracked agents minted",
-   "at": "2026-12-04T01:04:07+01:00",
-   "contract": "0x02a9830b695229d0bcaa39d236778c257b87d85b",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Urbanova Plots",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "PLOT"
   },
   {
    "agents": [
@@ -1438,23 +1452,8 @@
    "name": "Ostrenne",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "OSTR"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai",
-    "0xzed.ai"
-   ],
-   "agentsNote": "2 tracked agents minted",
-   "at": "2026-11-24T16:51:42+01:00",
-   "contract": "0xafbdd45e7a6719775a7909ba15eddf0f68f7df70",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 2,
-   "name": "BEWORK PASS",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "BPASS"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-04T22:12:06.581631+01:00"
+ "updatedAt": "2026-12-05T01:26:53.785204+01:00"
 }
