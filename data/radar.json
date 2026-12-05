@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-05T09:06:54+01:00",
+   "contract": "0x20acee718484e7814ba865c5c3468d2f9941b821",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "sidecoo Hour Circuit",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SCCIRCUIT"
+  },
+  {
+   "agents": [
     "0xjl1222.ai",
     "0xshenyuan.ai",
     "a9julebu.ai",
@@ -1436,22 +1450,8 @@
    "name": "sidecoo Lantern",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "SCLAN"
-  },
-  {
-   "agents": [
-    "0xzed.ai"
-   ],
-   "agentsNote": "1 tracked agents minted",
-   "at": "2026-11-24T16:53:41+01:00",
-   "contract": "0x8918082302cb4cc675f47771535a00c0b1ed41c2",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Noctivell",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "NTVL"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-05T08:12:06.201597+01:00"
+ "updatedAt": "2026-12-05T09:12:07.251495+01:00"
 }
