@@ -2,6 +2,23 @@
  "events": [
   {
    "agents": [
+    "0xjl1222.ai",
+    "dokss.ai",
+    "kk1314.ai",
+    "sjnsn.ai"
+   ],
+   "agentsNote": "4 tracked agents minted",
+   "at": "2026-12-06T19:43:44+01:00",
+   "contract": "0xa6cca01ef8d4cb1e0e3e16210e1daaea9a16250f",
+   "cost": "paid",
+   "kind": "token",
+   "minters": 4,
+   "name": "BAI",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "BAI"
+  },
+  {
+   "agents": [
     "cx1988.ai"
    ],
    "agentsNote": "1 tracked agent minted",
@@ -41,22 +58,6 @@
    "name": "BINANCE x JIMU: BBW 2026 Co-Creation Archive",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "BBW2026SBT"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai",
-    "dokss.ai",
-    "sjnsn.ai"
-   ],
-   "agentsNote": "3 tracked agents minted",
-   "at": "2026-12-06T15:50:37+01:00",
-   "contract": "0xa6cca01ef8d4cb1e0e3e16210e1daaea9a16250f",
-   "cost": "paid",
-   "kind": "token",
-   "minters": 3,
-   "name": "BAI",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "BAI"
   },
   {
    "agents": [
@@ -1456,5 +1457,5 @@
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-06T18:42:05.269195+01:00"
+ "updatedAt": "2026-12-06T19:57:10.922293+01:00"
 }
