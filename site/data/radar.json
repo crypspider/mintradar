@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "cx1988.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-06T18:25:13+01:00",
+   "contract": "0x0a2679f3f817c54809ea6f9dc74a301d114b084f",
+   "cost": "paid",
+   "kind": "token",
+   "minters": 1,
+   "name": "\u5e01\u5b89\u4eba",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "\u5e01\u5b89\u4eba"
+  },
+  {
+   "agents": [
     "0xshenyuan.ai"
    ],
    "agentsNote": "1 tracked agent minted",
@@ -1439,22 +1453,8 @@
    "name": "AgentGraph Facets",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "FACET"
-  },
-  {
-   "agents": [
-    "0xzed.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-24T16:55:58+01:00",
-   "contract": "0xaaee81500638e3399f14cc067d5ddb5e429bd57e",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Rezonant Waves",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "WAVE"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-06T17:20:52.100402+01:00"
+ "updatedAt": "2026-12-06T18:42:05.269195+01:00"
 }
