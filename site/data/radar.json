@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "bigj8.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-06T16:44:13+01:00",
+   "contract": "0x24a67b300b9de4207f46d522ad65e496c45f03d1",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "BINANCE x JIMU: BBW 2026 Co-Creation Archive",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "BBW2026SBT"
+  },
+  {
+   "agents": [
     "0xjl1222.ai",
     "dokss.ai",
     "sjnsn.ai"
@@ -1439,22 +1453,8 @@
    "name": "Kryntar Divers",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "KRYNT"
-  },
-  {
-   "agents": [
-    "0xzed.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-24T16:55:38+01:00",
-   "contract": "0xb904462778ac6206030bfb4f4542b29f421ea0b7",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "ChampX Cargo",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "CXC"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-06T16:01:57.780583+01:00"
+ "updatedAt": "2026-12-06T17:03:13.006100+01:00"
 }
