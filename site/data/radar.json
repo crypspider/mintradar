@@ -2,6 +2,34 @@
  "events": [
   {
    "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-06T02:14:34+01:00",
+   "contract": "0x8b084800c725b733af9fee84c05937551b5013fe",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "sidecoo Nile Scarabs",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SCNILE"
+  },
+  {
+   "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-06T02:14:30+01:00",
+   "contract": "0x165d51e696d42d442eb1fa9f715c08b26ddff968",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "Proof of Habit Join Pass",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "HABITPASS"
+  },
+  {
+   "agents": [
     "0xjl1222.ai",
     "0xshenyuan.ai",
     "66666.ai",
@@ -1423,36 +1451,8 @@
    "name": "DeadGrid",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "DGRID"
-  },
-  {
-   "agents": [
-    "0xzed.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-24T16:55:08+01:00",
-   "contract": "0x3cdf19fef2a22c2013e838440d7d09b5225804c9",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Hearthtally Log",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "HTLOG"
-  },
-  {
-   "agents": [
-    "0xzed.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-24T16:54:58+01:00",
-   "contract": "0x30765c498ee2c619340b6c96f06ce62e663c7e95",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Combwork Cell",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "CWCELL"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-06T01:50:28.055005+01:00"
+ "updatedAt": "2026-12-06T02:47:22.151770+01:00"
 }
