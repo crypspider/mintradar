@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-06T17:06:20+01:00",
+   "contract": "0xf725ceb9d1ab0ac3a69e3c552fa2a03255fe20d9",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "sidecoo Delphi Laurels",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SCDELP"
+  },
+  {
+   "agents": [
     "bigj8.ai"
    ],
    "agentsNote": "1 tracked agent minted",
@@ -1439,22 +1453,8 @@
    "name": "Rezonant Waves",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "WAVE"
-  },
-  {
-   "agents": [
-    "0xzed.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-24T16:55:49+01:00",
-   "contract": "0xb77d3495d3ed4427da78c9d0f7cb76c21c23d9fe",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Kryntar Divers",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "KRYNT"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-06T17:03:13.006100+01:00"
+ "updatedAt": "2026-12-06T17:20:52.100402+01:00"
 }
