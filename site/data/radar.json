@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-06T23:02:17+01:00",
+   "contract": "0xd32634566b2e9abe867bf3bf2e9417787cbe20f2",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "sidecoo Maya Daystones",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SCMAYA"
+  },
+  {
+   "agents": [
     "0xjl1222.ai",
     "dokss.ai",
     "kk1314.ai",
@@ -1440,22 +1454,8 @@
    "name": "Terra Plots",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "PLOT"
-  },
-  {
-   "agents": [
-    "0xzed.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-24T16:56:07+01:00",
-   "contract": "0x3c34e1d8137db14a3e97c1b8f174cac66504070f",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "AgentGraph Facets",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "FACET"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-06T19:57:10.922293+01:00"
+ "updatedAt": "2026-12-06T23:12:10.912064+01:00"
 }
