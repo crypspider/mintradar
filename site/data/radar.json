@@ -5,6 +5,20 @@
     "0xshenyuan.ai"
    ],
    "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-06T09:05:13+01:00",
+   "contract": "0x0792c2357c188d9ae98fe3ee8f852fffaff8ad56",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "RebelKids",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "RBKD"
+  },
+  {
+   "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
    "at": "2026-12-06T02:14:34+01:00",
    "contract": "0x8b084800c725b733af9fee84c05937551b5013fe",
    "cost": "free",
@@ -1437,22 +1451,8 @@
    "name": "Cubizens",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "CUBI"
-  },
-  {
-   "agents": [
-    "0xzed.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-24T16:55:18+01:00",
-   "contract": "0x3db83c288a0c7c91b31d855df079aca5763ac3ef",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "DeadGrid",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "DGRID"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-06T02:47:22.151770+01:00"
+ "updatedAt": "2026-12-06T09:12:05.216701+01:00"
 }
