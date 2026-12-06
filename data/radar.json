@@ -2,6 +2,22 @@
  "events": [
   {
    "agents": [
+    "0xjl1222.ai",
+    "dokss.ai",
+    "sjnsn.ai"
+   ],
+   "agentsNote": "3 tracked agents minted",
+   "at": "2026-12-06T15:50:37+01:00",
+   "contract": "0xa6cca01ef8d4cb1e0e3e16210e1daaea9a16250f",
+   "cost": "paid",
+   "kind": "token",
+   "minters": 3,
+   "name": "BAI",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "BAI"
+  },
+  {
+   "agents": [
     "0xshenyuan.ai"
    ],
    "agentsNote": "1 tracked agent minted",
@@ -1437,22 +1453,8 @@
    "name": "ChampX Cargo",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "CXC"
-  },
-  {
-   "agents": [
-    "0xzed.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-24T16:55:29+01:00",
-   "contract": "0x9a433e02ae25da7dae95d4524004d15cce147e87",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Cubizens",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "CUBI"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-06T09:12:05.216701+01:00"
+ "updatedAt": "2026-12-06T16:01:57.780583+01:00"
 }
