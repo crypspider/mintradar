@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-07T22:01:55+01:00",
+   "contract": "0x537943dfe433a0e6577736cebe9376e1b6f1de64",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": ".ai Fighter Packs",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SCPACK"
+  },
+  {
+   "agents": [
     "0xjl1222.ai"
    ],
    "agentsNote": "1 tracked agent minted",
@@ -1439,22 +1453,8 @@
    "name": "Mechfarm",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "MECHFARM"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-25T08:55:23+01:00",
-   "contract": "0xfa54fbf11da921bd1cbabe639b983c00bbe5d848",
-   "cost": "free",
-   "kind": "token",
-   "minters": 1,
-   "name": "NEXAPASS",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "NEXA"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-07T19:27:11.500268+01:00"
+ "updatedAt": "2026-12-07T22:12:09.519209+01:00"
 }
