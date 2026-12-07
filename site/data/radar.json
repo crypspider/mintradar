@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xjl1222.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-07T15:33:16+01:00",
+   "contract": "0xad348db68f03706c43e7a9265dcccfa753e17ef0",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "Vortex Sigil Pass",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "VSIGIL"
+  },
+  {
+   "agents": [
     "afeng123.ai"
    ],
    "agentsNote": "1 tracked agent minted",
@@ -1439,23 +1453,8 @@
    "name": "BLACKSITE Fragments",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "FRAG"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai",
-    "0xzed.ai"
-   ],
-   "agentsNote": "2 tracked agents minted",
-   "at": "2026-11-24T17:09:39+01:00",
-   "contract": "0x409cfe3747f1ac20f267b50bcbb6a4e9406da3a8",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 2,
-   "name": "sidecoo Daily",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "SCDAILY"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-07T14:27:04.118844+01:00"
+ "updatedAt": "2026-12-07T15:56:57.619623+01:00"
 }
