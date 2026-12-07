@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "afeng123.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-07T14:20:43+01:00",
+   "contract": "0x88b75b8d97c488798a3734ac1a24997abdf57e80",
+   "cost": "paid",
+   "kind": "token",
+   "minters": 1,
+   "name": "Credit4",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "CREDIT4"
+  },
+  {
+   "agents": [
     "0xshenyuan.ai"
    ],
    "agentsNote": "1 tracked agent minted",
@@ -1440,22 +1454,8 @@
    "name": "sidecoo Daily",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "SCDAILY"
-  },
-  {
-   "agents": [
-    "0xzed.ai"
-   ],
-   "agentsNote": "1 tracked agents minted",
-   "at": "2026-11-24T17:03:27+01:00",
-   "contract": "0x38c1695eb72b7522c8d6452a4ce27122532a0d69",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "AgentNova Remnants",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "REMNANT"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-07T14:12:07.212111+01:00"
+ "updatedAt": "2026-12-07T14:27:04.118844+01:00"
 }
