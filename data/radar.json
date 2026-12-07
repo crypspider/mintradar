@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-07T17:04:15+01:00",
+   "contract": "0xa98be4b15e093a022aa2a4667bb28a61b585b547",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "sidecoo Petra Obelisks",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SCPETR"
+  },
+  {
+   "agents": [
     "0xjl1222.ai"
    ],
    "agentsNote": "1 tracked agent minted",
@@ -1439,22 +1453,8 @@
    "name": "MECHA",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "MECHA"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-25T01:00:01+01:00",
-   "contract": "0x369548923912d42f990a879e813547556a792d93",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "BLACKSITE Fragments",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "FRAG"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-07T15:56:57.619623+01:00"
+ "updatedAt": "2026-12-07T17:12:43.600590+01:00"
 }
