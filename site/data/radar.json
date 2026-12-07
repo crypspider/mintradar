@@ -2,6 +2,23 @@
  "events": [
   {
    "agents": [
+    "0xjl1222.ai",
+    "dokss.ai",
+    "kk1314.ai",
+    "sjnsn.ai"
+   ],
+   "agentsNote": "4 tracked agents minted",
+   "at": "2026-12-07T17:36:49+01:00",
+   "contract": "0xa6cca01ef8d4cb1e0e3e16210e1daaea9a16250f",
+   "cost": "paid",
+   "kind": "token",
+   "minters": 4,
+   "name": "BAI",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "BAI"
+  },
+  {
+   "agents": [
     "0xshenyuan.ai"
    ],
    "agentsNote": "1 tracked agent minted",
@@ -129,23 +146,6 @@
    "name": "sidecoo Viking Longships",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "SCVIKG"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai",
-    "dokss.ai",
-    "kk1314.ai",
-    "sjnsn.ai"
-   ],
-   "agentsNote": "4 tracked agents minted",
-   "at": "2026-12-07T10:38:20+01:00",
-   "contract": "0xa6cca01ef8d4cb1e0e3e16210e1daaea9a16250f",
-   "cost": "paid",
-   "kind": "token",
-   "minters": 4,
-   "name": "BAI",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "BAI"
   },
   {
    "agents": [
@@ -1456,5 +1456,5 @@
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-07T17:12:43.600590+01:00"
+ "updatedAt": "2026-12-07T17:42:07.070259+01:00"
 }
