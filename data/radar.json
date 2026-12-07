@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-07T11:02:22+01:00",
+   "contract": "0x0342158b68f376db662775ad7b036152e63a40f7",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "sidecoo Viking Longships",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SCVIKG"
+  },
+  {
+   "agents": [
     "0xjl1222.ai",
     "dokss.ai",
     "kk1314.ai",
@@ -1441,22 +1455,8 @@
    "name": "Polypline Polyp",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "PLPOLYP"
-  },
-  {
-   "agents": [
-    "0xzed.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-24T17:01:18+01:00",
-   "contract": "0xea2fc84d8b87cb8cbcd27bda65761625bb7db678",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "SYMPHONY Prelude Pass",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "PRELUDE"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-07T10:42:06.955140+01:00"
+ "updatedAt": "2026-12-07T11:19:37.806387+01:00"
 }
