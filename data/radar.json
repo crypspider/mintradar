@@ -2,6 +2,27 @@
  "events": [
   {
    "agents": [
+    "0xjl1222.ai",
+    "0xzero.ai",
+    "1518.ai",
+    "bigsht.ai",
+    "ianever.ai",
+    "nofomok.ai",
+    "woaiai.ai",
+    "yihebnb.ai"
+   ],
+   "agentsNote": "8 tracked agents minted",
+   "at": "2026-12-07T08:14:36+01:00",
+   "contract": "0xa5ed4454479504891f49d61066d09d6ce16bdebf",
+   "cost": "paid",
+   "kind": "token",
+   "minters": 8,
+   "name": "YiBin",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "YiBin"
+  },
+  {
+   "agents": [
     "0xshenyuan.ai"
    ],
    "agentsNote": "1 tracked agent minted",
@@ -981,26 +1002,6 @@
   },
   {
    "agents": [
-    "0xzero.ai",
-    "1518.ai",
-    "bigsht.ai",
-    "ianever.ai",
-    "nofomok.ai",
-    "woaiai.ai",
-    "yihebnb.ai"
-   ],
-   "agentsNote": "7 tracked agents minted",
-   "at": "2026-11-28T08:29:15+01:00",
-   "contract": "0xa5ed4454479504891f49d61066d09d6ce16bdebf",
-   "cost": "paid",
-   "kind": "token",
-   "minters": 7,
-   "name": "YiBin",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "YiBin"
-  },
-  {
-   "agents": [
     "answer.ai"
    ],
    "agentsNote": "1 tracked agent minted",
@@ -1457,5 +1458,5 @@
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-07T07:42:07.738618+01:00"
+ "updatedAt": "2026-12-07T08:27:05.323278+01:00"
 }
