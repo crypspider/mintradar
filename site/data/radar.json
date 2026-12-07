@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xjl1222.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-07T06:16:19+01:00",
+   "contract": "0xd22d5e2eca6b172ac2166453f8131375b382d6b0",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "Chrono Beacon Pass",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "CBEACON"
+  },
+  {
+   "agents": [
     "0xjl1222.ai",
     "0xshenyuan.ai",
     "66666.ai",
@@ -1440,22 +1454,8 @@
    "name": "Pixel Laptop",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "PLAPTOP"
-  },
-  {
-   "agents": [
-    "0xzed.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-24T16:56:17+01:00",
-   "contract": "0x270d76bc223850e1729ca345da552bbc1b99833c",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Terra Plots",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "PLOT"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-07T01:57:52.660601+01:00"
+ "updatedAt": "2026-12-07T06:31:41.618218+01:00"
 }
