@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-07T14:05:58+01:00",
+   "contract": "0xc85b8654c28766434e2dcda11ca5864657e2defe",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "sidecoo Olympia Torches",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SCOLYM"
+  },
+  {
+   "agents": [
     "0xjl1222.ai",
     "0xshenyuan.ai",
     "66666.ai",
@@ -1440,22 +1454,8 @@
    "name": "AgentNova Remnants",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "REMNANT"
-  },
-  {
-   "agents": [
-    "0xzed.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-24T17:03:10+01:00",
-   "contract": "0xee00e17ccffab7f72f1c7db9ad03478fc45b5deb",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "TalvBot",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "TBOT"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-07T12:42:03.881197+01:00"
+ "updatedAt": "2026-12-07T14:12:07.212111+01:00"
 }
