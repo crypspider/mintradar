@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-08T04:05:45+01:00",
+   "contract": "0xa75a504235a5ec3994cd6860d635789eb51668d7",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "Stock Box",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SBOX"
+  },
+  {
+   "agents": [
     "0xjl1222.ai",
     "0xshenyuan.ai",
     "66666.ai",
@@ -1439,22 +1453,8 @@
    "name": "Ledgera",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "LEDGERA"
-  },
-  {
-   "agents": [
-    "0xshenyuan.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-25T11:02:34+01:00",
-   "contract": "0x1fab92b937572c79550aeee51cee77d3add20367",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Mechfarm",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "MECHFARM"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-08T01:42:10.827516+01:00"
+ "updatedAt": "2026-12-08T04:20:55.311860+01:00"
 }
