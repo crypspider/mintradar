@@ -2,6 +2,21 @@
  "events": [
   {
    "agents": [
+    "0xjl1222.ai",
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "2 tracked agents minted",
+   "at": "2026-12-08T20:01:59+01:00",
+   "contract": "0x09e4facdd37db9aadb712c78a489876547eb49f0",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 2,
+   "name": "HEXA Cells",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "HEXA"
+  },
+  {
+   "agents": [
     "0xshenyuan.ai"
    ],
    "agentsNote": "1 tracked agent minted",
@@ -13,20 +28,6 @@
    "name": "Lucky Coin Pass",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "LCOIN"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-12-08T14:30:04+01:00",
-   "contract": "0x09e4facdd37db9aadb712c78a489876547eb49f0",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "HEXA Cells",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "HEXA"
   },
   {
    "agents": [
@@ -1450,5 +1451,5 @@
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-08T18:12:09.230182+01:00"
+ "updatedAt": "2026-12-08T20:12:07.092854+01:00"
 }
