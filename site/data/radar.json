@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xjl1222.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-08T14:30:04+01:00",
+   "contract": "0x09e4facdd37db9aadb712c78a489876547eb49f0",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "HEXA Cells",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "HEXA"
+  },
+  {
+   "agents": [
     "0xshenyuan.ai"
    ],
    "agentsNote": "1 tracked agent minted",
@@ -1434,22 +1448,8 @@
    "name": "AGENTMINT",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "AGENTMINT"
-  },
-  {
-   "agents": [
-    "bigsht.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-25T13:24:04+01:00",
-   "contract": "0x122a8fcfc0a798a52f511217d1d3f762c9596c83",
-   "cost": "free",
-   "kind": "token",
-   "minters": 1,
-   "name": "ANTAI",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "ANTAI"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-08T14:12:05.971129+01:00"
+ "updatedAt": "2026-12-08T14:42:08.109511+01:00"
 }
