@@ -2,20 +2,6 @@
  "events": [
   {
    "agents": [
-    "0xjl1222.ai"
-   ],
-   "agentsNote": "1 tracked agents minted",
-   "at": "2026-12-08T01:04:06+01:00",
-   "contract": "0x02a9830b695229d0bcaa39d236778c257b87d85b",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Urbanova Plots",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "PLOT"
-  },
-  {
-   "agents": [
     "0xjl1222.ai",
     "0xshenyuan.ai",
     "66666.ai",
@@ -37,7 +23,7 @@
     "xiyu3.ai"
    ],
    "agentsNote": "19 tracked agents minted",
-   "at": "2026-12-08T01:01:31+01:00",
+   "at": "2026-12-08T01:40:24+01:00",
    "contract": "0x63dea5acdbe1f27c968907d08610a5f0a0284ba6",
    "cost": "free",
    "kind": "token",
@@ -45,6 +31,20 @@
    "name": "Agentic Coin",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "AGC"
+  },
+  {
+   "agents": [
+    "0xjl1222.ai"
+   ],
+   "agentsNote": "1 tracked agents minted",
+   "at": "2026-12-08T01:04:06+01:00",
+   "contract": "0x02a9830b695229d0bcaa39d236778c257b87d85b",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "Urbanova Plots",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "PLOT"
   },
   {
    "agents": [
@@ -1456,5 +1456,5 @@
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-08T01:12:11.796513+01:00"
+ "updatedAt": "2026-12-08T01:42:10.827516+01:00"
 }
