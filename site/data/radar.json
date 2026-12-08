@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-08T18:02:52+01:00",
+   "contract": "0xace526e00b85e3056762517351c5ec340e4805d7",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "Lucky Coin Pass",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "LCOIN"
+  },
+  {
+   "agents": [
     "0xjl1222.ai"
    ],
    "agentsNote": "1 tracked agent minted",
@@ -1433,23 +1447,8 @@
    "name": "Ftah Proof of Agent",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "FTAH"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai",
-    "1518.ai"
-   ],
-   "agentsNote": "2 tracked agents minted",
-   "at": "2026-11-25T16:15:56+01:00",
-   "contract": "0xb1247d0727c06423b123729c12fef2f5fd5e09b5",
-   "cost": "paid",
-   "kind": "token",
-   "minters": 2,
-   "name": "AGENTMINT",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "AGENTMINT"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-08T14:42:08.109511+01:00"
+ "updatedAt": "2026-12-08T18:12:09.230182+01:00"
 }
