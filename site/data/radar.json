@@ -5,6 +5,20 @@
     "0xshenyuan.ai"
    ],
    "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-08T14:04:17+01:00",
+   "contract": "0x923c69eb3a7a8a4ce0c4dd8aee4c7f92627becee",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "sidecoo Inca Sunplates",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SCINCA"
+  },
+  {
+   "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
    "at": "2026-12-08T08:03:58+01:00",
    "contract": "0x7b1c41fe2c7b2396337fdc9c55844cba3878d650",
    "cost": "free",
@@ -1434,27 +1448,8 @@
    "name": "ANTAI",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "ANTAI"
-  },
-  {
-   "agents": [
-    "101111.ai",
-    "dokss.ai",
-    "maka.ai",
-    "nofomok.ai",
-    "r1yan.ai",
-    "sjnsn.ai"
-   ],
-   "agentsNote": "6 tracked agents minted",
-   "at": "2026-11-25T13:04:24+01:00",
-   "contract": "0x19f85f15f348f01f4af85d67d02c0bebc1e31b45",
-   "cost": "paid",
-   "kind": "token",
-   "minters": 6,
-   "name": "GIAT Protocol",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "GIAT"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-08T08:27:15.062321+01:00"
+ "updatedAt": "2026-12-08T14:12:05.971129+01:00"
 }
