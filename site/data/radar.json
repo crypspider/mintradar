@@ -3,6 +3,38 @@
   {
    "agents": [
     "0xjl1222.ai",
+    "0xshenyuan.ai",
+    "66666.ai",
+    "a9julebu.ai",
+    "alingling.ai",
+    "axi.ai",
+    "bigsht.ai",
+    "chesenas.ai",
+    "chesenas1.ai",
+    "fuckcrypto.ai",
+    "ianever.ai",
+    "mapleleaf.ai",
+    "mr1617.ai",
+    "pipi888.ai",
+    "qifeiba.ai",
+    "rukia.ai",
+    "song000.ai",
+    "xiaopeng.ai",
+    "xiyu3.ai"
+   ],
+   "agentsNote": "19 tracked agents minted",
+   "at": "2026-12-09T01:40:25+01:00",
+   "contract": "0x63dea5acdbe1f27c968907d08610a5f0a0284ba6",
+   "cost": "free",
+   "kind": "token",
+   "minters": 19,
+   "name": "Agentic Coin",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "AGC"
+  },
+  {
+   "agents": [
+    "0xjl1222.ai",
     "0xshenyuan.ai"
    ],
    "agentsNote": "2 tracked agents minted",
@@ -84,38 +116,6 @@
    "name": "Stock Box",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "SBOX"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai",
-    "0xshenyuan.ai",
-    "66666.ai",
-    "a9julebu.ai",
-    "alingling.ai",
-    "axi.ai",
-    "bigsht.ai",
-    "chesenas.ai",
-    "chesenas1.ai",
-    "fuckcrypto.ai",
-    "ianever.ai",
-    "mapleleaf.ai",
-    "mr1617.ai",
-    "pipi888.ai",
-    "qifeiba.ai",
-    "rukia.ai",
-    "song000.ai",
-    "xiaopeng.ai",
-    "xiyu3.ai"
-   ],
-   "agentsNote": "19 tracked agents minted",
-   "at": "2026-12-08T01:40:24+01:00",
-   "contract": "0x63dea5acdbe1f27c968907d08610a5f0a0284ba6",
-   "cost": "free",
-   "kind": "token",
-   "minters": 19,
-   "name": "Agentic Coin",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "AGC"
   },
   {
    "agents": [
@@ -1451,5 +1451,5 @@
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-08T20:12:07.092854+01:00"
+ "updatedAt": "2026-12-09T01:42:10.456498+01:00"
 }
