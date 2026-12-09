@@ -5,6 +5,34 @@
     "0xshenyuan.ai"
    ],
    "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-09T06:02:15+01:00",
+   "contract": "0xab6a918a12a80fafc5c7a24ac4cc450b5cc69abb",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "Star Badge Pass",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SBADGE"
+  },
+  {
+   "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-09T06:02:12+01:00",
+   "contract": "0x5db2dcd62910d2dc8369bcbed681275ea5b0faff",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "sidecoo Easter Moai",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SCMOAI"
+  },
+  {
+   "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
    "at": "2026-12-09T04:02:58+01:00",
    "contract": "0x5c51d82755d6d39b77f74be21d31f8d90a1b9532",
    "cost": "free",
@@ -1420,36 +1448,8 @@
    "name": "AgentSummit",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "SMMT"
-  },
-  {
-   "agents": [
-    "0xshenyuan.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-25T22:02:53+01:00",
-   "contract": "0xd82ed99905416a4860d9ae46d39a862e30daebac",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Hootfarm",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "HOOT"
-  },
-  {
-   "agents": [
-    "0xshenyuan.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-25T22:02:49+01:00",
-   "contract": "0x4de09021d3c82a6d7c5bad28733f7b2289062b69",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Crabbit",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "CRABBIT"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-09T04:12:08.132606+01:00"
+ "updatedAt": "2026-12-09T06:12:12.592172+01:00"
 }
