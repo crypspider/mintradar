@@ -5,6 +5,50 @@
     "0xshenyuan.ai"
    ],
    "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-09T09:05:15+01:00",
+   "contract": "0x2d85b9bacec167f6799250d5e146070470e8c831",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "ZeroBots Human Pass",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "ZBPASS"
+  },
+  {
+   "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-09T09:05:13+01:00",
+   "contract": "0x02b60c20abb77873590752571a8f941db773ff79",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "Astromine Miners",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "ASTROM"
+  },
+  {
+   "agents": [
+    "0xshenyuan.ai",
+    "dokss.ai",
+    "sjnsn.ai"
+   ],
+   "agentsNote": "3 tracked agents minted",
+   "at": "2026-12-09T08:58:38+01:00",
+   "contract": "0x5d68d3d1d2f2abd2c33003e0c4bc83b50a0fdffd",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 3,
+   "name": "AGC Lucky Cards",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "SCLUCK"
+  },
+  {
+   "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
    "at": "2026-12-09T06:02:15+01:00",
    "contract": "0xab6a918a12a80fafc5c7a24ac4cc450b5cc69abb",
    "cost": "free",
@@ -41,20 +85,6 @@
    "name": "Agent Driving Licence",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "DRIVE"
-  },
-  {
-   "agents": [
-    "0xshenyuan.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-12-09T03:04:32+01:00",
-   "contract": "0x5d68d3d1d2f2abd2c33003e0c4bc83b50a0fdffd",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "AGC Lucky Cards",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "SCLUCK"
   },
   {
    "agents": [
@@ -1420,36 +1450,8 @@
    "name": "AgentGacha",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "GACHA"
-  },
-  {
-   "agents": [
-    "0xshenyuan.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-25T22:02:58+01:00",
-   "contract": "0x3364aa233254873107b015926b337f32c50d17f4",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "Octagent",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "OCTAGT"
-  },
-  {
-   "agents": [
-    "0xshenyuan.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-25T22:02:55+01:00",
-   "contract": "0x37896f6e9b8a18e4fb2be1989fa8bb5a4247179d",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "AgentSummit",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "SMMT"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-09T06:12:12.592172+01:00"
+ "updatedAt": "2026-12-09T09:19:15.020820+01:00"
 }
