@@ -5,6 +5,20 @@
     "0xshenyuan.ai"
    ],
    "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-09T04:02:58+01:00",
+   "contract": "0x5c51d82755d6d39b77f74be21d31f8d90a1b9532",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "Agent Driving Licence",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "DRIVE"
+  },
+  {
+   "agents": [
+    "0xshenyuan.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
    "at": "2026-12-09T03:04:32+01:00",
    "contract": "0x5d68d3d1d2f2abd2c33003e0c4bc83b50a0fdffd",
    "cost": "free",
@@ -1434,22 +1448,8 @@
    "name": "Crabbit",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "CRABBIT"
-  },
-  {
-   "agents": [
-    "0xshenyuan.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-25T22:02:46+01:00",
-   "contract": "0xf63149103aeb2470a13fed40b66aae2ee05b8849",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "MindLantern",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "MLNT"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-09T03:12:10.121284+01:00"
+ "updatedAt": "2026-12-09T04:12:08.132606+01:00"
 }
