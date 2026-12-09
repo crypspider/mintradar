@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xjl1222.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-09T13:55:05+01:00",
+   "contract": "0xa3935c432f9cc406535e429b14ee3dc425b4e6dd",
+   "cost": "paid",
+   "kind": "token",
+   "minters": 1,
+   "name": "Neiro",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "Neiro"
+  },
+  {
+   "agents": [
     "0xshenyuan.ai"
    ],
    "agentsNote": "1 tracked agent minted",
@@ -1436,22 +1450,8 @@
    "name": "F0B90B",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "F0B90B"
-  },
-  {
-   "agents": [
-    "0xjl1222.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-26T12:00:02+01:00",
-   "contract": "0x5456f2c26d0fea3ac7bf462401c96453a1db8888",
-   "cost": "free",
-   "kind": "token",
-   "minters": 1,
-   "name": "AgentGacha",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "GACHA"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-09T09:19:15.020820+01:00"
+ "updatedAt": "2026-12-09T13:57:13.528602+01:00"
 }
