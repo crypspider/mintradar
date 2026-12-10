@@ -10,14 +10,15 @@
     "ny1.ai",
     "owenx.ai",
     "vvxxc.ai",
+    "wyxcl.ai",
     "xiaopeng.ai"
    ],
-   "agentsNote": "9 tracked agents minted",
-   "at": "2026-12-10T21:33:02+01:00",
+   "agentsNote": "10 tracked agents minted",
+   "at": "2026-12-10T22:19:08+01:00",
    "contract": "0xaeecfa967136f85e850f2b28c1abc709f46afa35",
    "cost": "free",
    "kind": "nft",
-   "minters": 9,
+   "minters": 10,
    "name": "AstroRace: Season 1 Pioneer",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "ARSP1"
@@ -1461,5 +1462,5 @@
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-10T21:42:03.124304+01:00"
+ "updatedAt": "2026-12-10T22:27:02.746143+01:00"
 }
