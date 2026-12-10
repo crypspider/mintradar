@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "ny1.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-10T15:00:30+01:00",
+   "contract": "0xaeecfa967136f85e850f2b28c1abc709f46afa35",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "AstroRace: Season 1 Pioneer",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "ARSP1"
+  },
+  {
+   "agents": [
     "0xjl1222.ai",
     "0xshenyuan.ai",
     "66666.ai",
@@ -1436,22 +1450,8 @@
    "name": "KEYPOT",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "KPOT"
-  },
-  {
-   "agents": [
-    "0xshenyuan.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-26T12:02:08+01:00",
-   "contract": "0xa5d6ed5a0b50f97e94cfc13618da24eef8d28cce",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "F0B90B",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "F0B90B"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-10T12:32:36.333873+01:00"
+ "updatedAt": "2026-12-10T15:12:04.201932+01:00"
 }
