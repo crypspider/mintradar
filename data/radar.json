@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "nofomok.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-11T15:40:57+01:00",
+   "contract": "0x7ba6afc4cead8432463622a70aad2ea0134f2027",
+   "cost": "paid",
+   "kind": "token",
+   "minters": 1,
+   "name": "\u7f8a\u6765",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "\u7f8a\u6765"
+  },
+  {
+   "agents": [
     "077.ai",
     "0xjl1222.ai",
     "0xzero.ai",
@@ -1466,22 +1480,8 @@
    "name": "AIVIRUS",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "AIVIRUS"
-  },
-  {
-   "agents": [
-    "nofomok.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-26T13:12:24+01:00",
-   "contract": "0xcdef2cee0feeb21fe1d94cdcba20e7cfb8b0994d",
-   "cost": "paid",
-   "kind": "token",
-   "minters": 1,
-   "name": "MEME AGENT COIN",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "MEME"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-11T15:48:38.165105+01:00"
+ "updatedAt": "2026-12-11T16:09:43.817528+01:00"
 }
