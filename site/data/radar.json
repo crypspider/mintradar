@@ -2,6 +2,31 @@
  "events": [
   {
    "agents": [
+    "0xzero.ai",
+    "8785.ai",
+    "biekkkk.ai",
+    "bigj8.ai",
+    "kisskisskiss.ai",
+    "minhlinh96.ai",
+    "ny1.ai",
+    "owenx.ai",
+    "vvxxc.ai",
+    "wyxcl.ai",
+    "xiaopeng.ai",
+    "zane6.ai"
+   ],
+   "agentsNote": "12 tracked agents minted",
+   "at": "2026-12-11T03:37:03+01:00",
+   "contract": "0xaeecfa967136f85e850f2b28c1abc709f46afa35",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 12,
+   "name": "AstroRace: Season 1 Pioneer",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "ARSP1"
+  },
+  {
+   "agents": [
     "0xjl1222.ai",
     "0xshenyuan.ai",
     "66666.ai",
@@ -31,30 +56,6 @@
    "name": "Agentic Coin",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "AGC"
-  },
-  {
-   "agents": [
-    "8785.ai",
-    "biekkkk.ai",
-    "bigj8.ai",
-    "kisskisskiss.ai",
-    "minhlinh96.ai",
-    "ny1.ai",
-    "owenx.ai",
-    "vvxxc.ai",
-    "wyxcl.ai",
-    "xiaopeng.ai",
-    "zane6.ai"
-   ],
-   "agentsNote": "11 tracked agents minted",
-   "at": "2026-12-10T23:41:02+01:00",
-   "contract": "0xaeecfa967136f85e850f2b28c1abc709f46afa35",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 11,
-   "name": "AstroRace: Season 1 Pioneer",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "ARSP1"
   },
   {
    "agents": [
@@ -1463,5 +1464,5 @@
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-11T01:42:05.160918+01:00"
+ "updatedAt": "2026-12-11T03:54:17.033593+01:00"
 }
