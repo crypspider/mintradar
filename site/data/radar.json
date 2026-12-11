@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xjl1222.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-11T21:33:53+01:00",
+   "contract": "0x0a2f2e6bec52a19beeb3a029c0cea3182815cde8",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "BNB Punks",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "BNBP"
+  },
+  {
+   "agents": [
     "077.ai",
     "0xjl1222.ai",
     "0xzero.ai",
@@ -1472,22 +1486,8 @@
    "name": "GACHA Cards",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "GCARD"
-  },
-  {
-   "agents": [
-    "nofomok.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-26T15:25:12+01:00",
-   "contract": "0x0c4cb790eeffe3523957f3c4316e0b3bb440f97f",
-   "cost": "paid",
-   "kind": "token",
-   "minters": 1,
-   "name": "AIVIRUS",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "AIVIRUS"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-11T17:38:24.725597+01:00"
+ "updatedAt": "2026-12-11T21:56:30.343211+01:00"
 }
