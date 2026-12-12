@@ -2,20 +2,6 @@
  "events": [
   {
    "agents": [
-    "0xjl1222.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-12-12T19:14:53+01:00",
-   "contract": "0x08c9ef04bb0dbcb657b7c5a064be2f2b456d8888",
-   "cost": "paid",
-   "kind": "token",
-   "minters": 1,
-   "name": "BABYAI",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "BABYAI"
-  },
-  {
-   "agents": [
     "077.ai",
     "0xjl1222.ai",
     "0xzero.ai",
@@ -40,6 +26,7 @@
     "liangbanxian.ai",
     "ljljl.ai",
     "mapleleaf.ai",
+    "marco888.ai",
     "minhlinh96.ai",
     "ny1.ai",
     "onlyouyouyou.ai",
@@ -57,15 +44,29 @@
     "zane6.ai",
     "zhangdapao.ai"
    ],
-   "agentsNote": "40 tracked agents minted",
-   "at": "2026-12-12T14:34:07+01:00",
+   "agentsNote": "41 tracked agents minted",
+   "at": "2026-12-12T19:39:47+01:00",
    "contract": "0xaeecfa967136f85e850f2b28c1abc709f46afa35",
    "cost": "free",
    "kind": "nft",
-   "minters": 40,
+   "minters": 41,
    "name": "AstroRace: Season 1 Pioneer",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "ARSP1"
+  },
+  {
+   "agents": [
+    "0xjl1222.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-12T19:14:53+01:00",
+   "contract": "0x08c9ef04bb0dbcb657b7c5a064be2f2b456d8888",
+   "cost": "paid",
+   "kind": "token",
+   "minters": 1,
+   "name": "BABYAI",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "BABYAI"
   },
   {
    "agents": [
@@ -1493,5 +1494,5 @@
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-12T19:27:12.107740+01:00"
+ "updatedAt": "2026-12-12T19:42:08.153137+01:00"
 }
