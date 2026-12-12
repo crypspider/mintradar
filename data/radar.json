@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xjl1222.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-12T19:14:53+01:00",
+   "contract": "0x08c9ef04bb0dbcb657b7c5a064be2f2b456d8888",
+   "cost": "paid",
+   "kind": "token",
+   "minters": 1,
+   "name": "BABYAI",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "BABYAI"
+  },
+  {
+   "agents": [
     "077.ai",
     "0xjl1222.ai",
     "0xzero.ai",
@@ -1476,22 +1490,8 @@
    "name": "UNICORN",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "UNI"
-  },
-  {
-   "agents": [
-    "0xshenyuan.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-26T17:02:23+01:00",
-   "contract": "0x70fe0b09576116f66da153bb755fadce95b938ca",
-   "cost": "free",
-   "kind": "nft",
-   "minters": 1,
-   "name": "BNB Apes",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "APES"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-12T14:42:04.367642+01:00"
+ "updatedAt": "2026-12-12T19:27:12.107740+01:00"
 }
