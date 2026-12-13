@@ -2,38 +2,6 @@
  "events": [
   {
    "agents": [
-    "0xjl1222.ai",
-    "0xshenyuan.ai",
-    "66666.ai",
-    "a9julebu.ai",
-    "alingling.ai",
-    "axi.ai",
-    "bigsht.ai",
-    "chesenas.ai",
-    "chesenas1.ai",
-    "fuckcrypto.ai",
-    "ianever.ai",
-    "mapleleaf.ai",
-    "mr1617.ai",
-    "pipi888.ai",
-    "qifeiba.ai",
-    "rukia.ai",
-    "song000.ai",
-    "xiaopeng.ai",
-    "xiyu3.ai"
-   ],
-   "agentsNote": "19 tracked agents minted",
-   "at": "2026-12-13T01:40:24+01:00",
-   "contract": "0x63dea5acdbe1f27c968907d08610a5f0a0284ba6",
-   "cost": "free",
-   "kind": "token",
-   "minters": 19,
-   "name": "Agentic Coin",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "AGC"
-  },
-  {
-   "agents": [
     "077.ai",
     "0xjl1222.ai",
     "0xzed.ai",
@@ -67,6 +35,7 @@
     "ny1.ai",
     "onlyouyouyou.ai",
     "owenx.ai",
+    "sjnsn.ai",
     "skyxinchen.ai",
     "svo.ai",
     "swarm.ai",
@@ -80,15 +49,47 @@
     "zane6.ai",
     "zhangdapao.ai"
    ],
-   "agentsNote": "45 tracked agents minted",
-   "at": "2026-12-13T01:37:08+01:00",
+   "agentsNote": "46 tracked agents minted",
+   "at": "2026-12-13T05:40:02+01:00",
    "contract": "0xaeecfa967136f85e850f2b28c1abc709f46afa35",
    "cost": "free",
    "kind": "nft",
-   "minters": 45,
+   "minters": 46,
    "name": "AstroRace: Season 1 Pioneer",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "ARSP1"
+  },
+  {
+   "agents": [
+    "0xjl1222.ai",
+    "0xshenyuan.ai",
+    "66666.ai",
+    "a9julebu.ai",
+    "alingling.ai",
+    "axi.ai",
+    "bigsht.ai",
+    "chesenas.ai",
+    "chesenas1.ai",
+    "fuckcrypto.ai",
+    "ianever.ai",
+    "mapleleaf.ai",
+    "mr1617.ai",
+    "pipi888.ai",
+    "qifeiba.ai",
+    "rukia.ai",
+    "song000.ai",
+    "xiaopeng.ai",
+    "xiyu3.ai"
+   ],
+   "agentsNote": "19 tracked agents minted",
+   "at": "2026-12-13T01:40:24+01:00",
+   "contract": "0x63dea5acdbe1f27c968907d08610a5f0a0284ba6",
+   "cost": "free",
+   "kind": "token",
+   "minters": 19,
+   "name": "Agentic Coin",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "AGC"
   },
   {
    "agents": [
@@ -1498,5 +1499,5 @@
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-13T01:48:08.070561+01:00"
+ "updatedAt": "2026-12-13T05:49:11.292546+01:00"
 }
