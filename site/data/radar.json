@@ -2,6 +2,20 @@
  "events": [
   {
    "agents": [
+    "0xjl1222.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-17T11:33:43+01:00",
+   "contract": "0x639f7b0297f9b59b136803c4ea0886a64d612027",
+   "cost": "paid",
+   "kind": "token",
+   "minters": 1,
+   "name": "\u54a9\u7965\u7965",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "\u54a9\u7965\u7965"
+  },
+  {
+   "agents": [
     "0xjl1222.ai",
     "0xshenyuan.ai",
     "66666.ai",
@@ -1487,22 +1501,8 @@
    "name": "KJC",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "KJC"
-  },
-  {
-   "agents": [
-    "mr1617.ai"
-   ],
-   "agentsNote": "1 tracked agents minted",
-   "at": "2026-11-27T16:02:09+01:00",
-   "contract": "0xb61da0e2353c900e2f91dd71093fd59afd162886",
-   "cost": "paid",
-   "kind": "token",
-   "minters": 1,
-   "name": "MEMESwap LPs",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "MS-LP"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-17T02:42:48.055843+01:00"
+ "updatedAt": "2026-12-17T11:42:03.054693+01:00"
 }
