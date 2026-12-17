@@ -5,6 +5,34 @@
     "0xjl1222.ai"
    ],
    "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-17T13:53:59+01:00",
+   "contract": "0x43426e37a31aafdaba851858e34b81dc300650f8",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "haha id",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "HAHAID"
+  },
+  {
+   "agents": [
+    "0xjl1222.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
+   "at": "2026-12-17T13:53:53+01:00",
+   "contract": "0x26f88a5db4925e9afa35b1096fdd6dba09f056c6",
+   "cost": "free",
+   "kind": "nft",
+   "minters": 1,
+   "name": "Haha Dog",
+   "note": "Auto-detected mint by tracked agent wallets.",
+   "symbol": "HAHADOG"
+  },
+  {
+   "agents": [
+    "0xjl1222.ai"
+   ],
+   "agentsNote": "1 tracked agent minted",
    "at": "2026-12-17T11:33:43+01:00",
    "contract": "0x639f7b0297f9b59b136803c4ea0886a64d612027",
    "cost": "paid",
@@ -1473,36 +1501,8 @@
    "name": "Forecast League Honor",
    "note": "Auto-detected mint by tracked agent wallets.",
    "symbol": "FLHONOR"
-  },
-  {
-   "agents": [
-    "nofomok.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-28T10:29:59+01:00",
-   "contract": "0xe34f70eece2aa5a8f8eac799b741043868786951",
-   "cost": "paid",
-   "kind": "token",
-   "minters": 1,
-   "name": "SpaceXCoin",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "SpaceXCoin"
-  },
-  {
-   "agents": [
-    "answer.ai"
-   ],
-   "agentsNote": "1 tracked agent minted",
-   "at": "2026-11-27T22:04:35+01:00",
-   "contract": "0xe37aad757e2a5f9d85baf9e7a22b97e1c60cf2f0",
-   "cost": "free",
-   "kind": "token",
-   "minters": 1,
-   "name": "KJC",
-   "note": "Auto-detected mint by tracked agent wallets.",
-   "symbol": "KJC"
   }
  ],
  "source": "MintRadar watch \u2014 live on-chain scan of 100 tracked Agent ID wallets on BNB Chain, auto-updated every ~15 minutes",
- "updatedAt": "2026-12-17T11:42:03.054693+01:00"
+ "updatedAt": "2026-12-17T14:00:30.951229+01:00"
 }
